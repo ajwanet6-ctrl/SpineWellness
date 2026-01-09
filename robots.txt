@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://magical-mooncake-054790.netlify.app/sitemap.xml
